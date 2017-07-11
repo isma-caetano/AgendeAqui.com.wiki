@@ -4,7 +4,7 @@ Imagem do modelo conceitual:
 link da imagem:
 https://drive.google.com/open?id=0Bya7pgyEXbUJazZVc1piblBBT00
 
-![20170710_224942](https://user-images.githubusercontent.com/15819607/28047843-59603306-65c3-11e7-9524-7cf46c8e9b32.jpg)
+![20170710_224942](https://user-images.githubusercontent.com/15819607/28047926-e93ce582-65c3-11e7-970a-bb798b4479ed.jpg)
 
 Usuário: Pessoa que utilizará nosso projeto, tanto administrador quanto Usuário_servidor/loja
       1. Nome: Nome do estabelecimento ou usuário_Cliente
