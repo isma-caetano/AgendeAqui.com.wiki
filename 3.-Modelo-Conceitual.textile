@@ -1,5 +1,9 @@
 Decidi por um projeto com objetivo em eficiência e com uma utilização simples e prática. A minha ideia é que os Usuario_servidores/loja montem o banco de dados com as informações necessárias, ou seja, ele vai montar a pagina dele com horário de atendimento, local e etc, onde os clientes em potencial podem entrar e ver o que é oferecido.
 
+Imagem do modelo conceitual:
+
+https://drive.google.com/open?id=0Bya7pgyEXbUJazZVc1piblBBT00
+
 
 Usuário: Pessoa que utilizará nosso projeto, tanto administrador quanto Usuário_servidor/loja
       1. Nome: Nome do estabelecimento ou usuário_Cliente
