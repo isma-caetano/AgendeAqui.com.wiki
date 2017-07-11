@@ -2,7 +2,7 @@ Decidi por um projeto com objetivo em eficiência e com uma utilização simples
 
 Imagem do modelo conceitual:
 
-https://drive.google.com/open?id=0Bya7pgyEXbUJazZVc1piblBBT00
+!https://drive.google.com/open?id=0Bya7pgyEXbUJazZVc1piblBBT00!
 
 
 Usuário: Pessoa que utilizará nosso projeto, tanto administrador quanto Usuário_servidor/loja
