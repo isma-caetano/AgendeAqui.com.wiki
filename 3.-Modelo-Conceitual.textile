@@ -1,11 +1,5 @@
 Decidi por um projeto com objetivo em eficiência e com uma utilização simples e prática. A minha ideia é que os Usuario_servidores/loja montem o banco de dados com as informações necessárias, ou seja, o usuario_servidor/loja vai montar a pagina dele com horário de atendimento, local e etc, onde os clientes em potencial podem entrar e ver o que é oferecido.
 
-Imagem do modelo conceitual:
-link da imagem:
-https://drive.google.com/open?id=0Bya7pgyEXbUJazZVc1piblBBT00
-
-!![20170710_224942](https://user-images.githubusercontent.com/15819607/28048057-cd9efb48-65c4-11e7-881a-d0cacb8f85e7.jpg)!
-
 Usuário: Pessoa que utilizará nosso projeto, tanto administrador quanto Usuário_servidor/loja
       1. Nome: Nome do estabelecimento ou usuário_Cliente
       2. Nº de Celular/Telefone: Será para enviar mensagens/ligar para lembrar da reserva 
@@ -23,3 +17,79 @@ Endereço: Endereço tanto de onde o estabelecimento fica quanto do usuário
 
 Horário: Para saber se o horário de procura esta disponível
       1. o Horário: Para saber se tem atendimento no Horário de pesquisa e se esta livre
+
+Imagem do modelo conceitual:
+link da imagem:
+https://drive.google.com/open?id=0Bya7pgyEXbUJazZVc1piblBBT00
+
+!![20170710_224942](https://user-images.githubusercontent.com/15819607/28048057-cd9efb48-65c4-11e7-881a-d0cacb8f85e7.jpg)!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
